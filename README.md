@@ -5,10 +5,10 @@ doble, en Windows, macOS y Linux, y en tu teléfono Android. Están en
 [Releases](https://github.com/DovleEntry/DovleEntry-downloads/releases), y en
 [www.dovleentry.com](https://www.dovleentry.com/#descargar) dice cómo instalarlos.
 
-The installers of [DovleEntry](https://www.dovleentry.com/#en): your personal finances in
+The installers of [DovleEntry](https://www.dovleentry.com/en/): your personal finances in
 double-entry bookkeeping, on Windows, macOS and Linux, and on your Android phone. They are in
 [Releases](https://github.com/DovleEntry/DovleEntry-downloads/releases), and
-[www.dovleentry.com](https://www.dovleentry.com/#download) says how to install them.
+[www.dovleentry.com](https://www.dovleentry.com/en/#download) says how to install them.
 
 Este repositorio solo tiene los instaladores, no el código de la aplicación. This repository only
 has the installers, not the code of the application.
